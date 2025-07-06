@@ -1,6 +1,6 @@
 # Notes:
 
-1. 
+![image](https://github.com/user-attachments/assets/ac2642fe-80e7-43f9-a647-6a46af0314c9)
 
 ### Tags: 
 1. 
