@@ -19,13 +19,16 @@
         * For example person where Michael is a node
         * Another example location where Sweden is there node
  
-* Properties -
-    * You can store data against nodes and relationships as properties properties are named key value pairs for example first name last name and position of an employee label and person Micheal node
-    * Nodes and relationships can have any number of properties and those of the same type do not have to have the same properties that is neo 4G is schema less
-    * Properties have a type integer, boolean, string, list, ETC and can be unique identifiers keys for specific node labels
+    * Properties -
+        * You can store data against nodes and relationships as properties properties are named key value pairs for example first name last name and position of an employee label and person Micheal node
+        * Nodes and relationships can have any number of properties and those of the same type do not have to have the same properties that is neo 4G is schema less
+        * Properties have a type integer, boolean, string, list, ETC and can be unique identifiers keys for specific node labels
 
 ### Tags: 
-1. 
+1. Node
+2. Lables
+3. Properties
+4. Relationships
 
 ### Certifcate: [Fundamental](https://graphacademy.neo4j.com/c/5ccd5bf7-61bf-4301-8de5-6cf6c7e6fb08/)
 ----------
